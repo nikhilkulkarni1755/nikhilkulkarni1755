@@ -15,6 +15,15 @@ SF Bay Area, CA · [nikhilkulkarni1755.com](https://nikhilkulkarni1755.com) · [
 | **[Iridium](https://iridiumhqmcp.com)** | Connect Claude or ChatGPT to your LinkedIn. Your agent reads profiles and posts, then drafts the comments, replies, and connection requests - and nothing sends until you approve it. This MCP Server was demo'd at WorkOS Demo Night. Perfect for people hiring and people jobseeking |
 | **[vLLM on EKS](https://github.com/nikhilkulkarni1755/vllm-eks-deployment)** | Multi-tenant GPU inference on a hard two-A10G budget. 2 Versions - Multimodel (each GPU hosts one model) vs Monomodel (scaling). Rebuilt on real scale-out, held under two-hour soaks. |
 
+### Iridium in action
+
+| 450 requests, 4 that matter | Met 3 people, connected with all 3 |
+| :---: | :---: |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./iridium-requests.png"><img src="./iridium-requests.avif" alt="Claude finds the 4 people worth accepting among 450 LinkedIn requests, then accepts them" width="270"></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="./iridium-mixer.png"><img src="./iridium-mixer.avif" alt="Claude sends personal connection requests to three people met at a mixer" width="270"></picture> |
+| [Watch with sound](https://www.youtube.com/watch?v=kQ_4D8_zZBM) | [Watch with sound](https://www.youtube.com/watch?v=WXAE-xAiUck) |
+
+Demo account, fictional people. [See the full 4-minute demo](https://github.com/nikhilkulkarni1755/iridium-linkedin-agent#demo).
+
 ## Open source
 
 | Repo | Contribution |
