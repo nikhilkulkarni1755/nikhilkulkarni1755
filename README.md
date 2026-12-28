@@ -1,3 +1,5 @@
+<a href="https://nikhilkulkarni1755.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./station.png"><img src="./station.svg" alt="Pixel art of a small ship pulsing its thrusters towards a space station at sunrise, as an astronaut on a robotic arm reaches out to catch it" width="100%"></picture></a>
+
 # Nikhil Kulkarni
 
 AI engineering and MLOps. I build inference infrastructure and agent-native tools.
